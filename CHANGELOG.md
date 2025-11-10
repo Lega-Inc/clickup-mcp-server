@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+### 🚀 New Features
+
+- **Task Linking Tools**:
+  - **add_task_link**: Create relationships between tasks (equivalent to ClickUp's Task Links feature)
+  - **get_task_links**: Retrieve all links/relationships for a task
+  - **delete_task_link**: Remove task links/relationships
+  - Supports linking tasks together for better task organization and dependency tracking
+  - Works with both regular task IDs and custom task IDs
+
 ### 🏗️ Architecture Improvements
 
 - **Major Refactoring: TaskService Composition Architecture**:
